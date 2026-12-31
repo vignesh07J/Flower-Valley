@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Local private configuration (never commit to GitHub)
+src/config/letterConfig.local.ts
+src/config/*.local.ts
+
+# Environment secrets & temporary files
+.env
+.env.*
+!.env.example
+.tmp_tex_stage/
+tmp/
+*.tmp
+
+# Raw uncompressed source assets (runtime optimized assets live in public/)
+assets_raw/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
